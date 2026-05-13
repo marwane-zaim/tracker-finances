@@ -8,11 +8,13 @@ import { Analytics } from "@vercel/analytics/react"
 
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <BrowserRouter>
-      <FinanceProvider>
-        <App />
-      </FinanceProvider>
-    </BrowserRouter>
-  </StrictMode>
+  <Analytics>
+    <StrictMode>
+      <BrowserRouter>
+        <FinanceProvider>
+          <App />
+        </FinanceProvider>
+      </BrowserRouter>
+    </StrictMode>
+  </Analytics>
 )
